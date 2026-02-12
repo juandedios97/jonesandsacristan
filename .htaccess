@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)$ $1.php [L]
+RewriteRule ^blog/([a-zA-Z0-9\-]+)$ blog-single.php?slug=$1 [L,QSA]
